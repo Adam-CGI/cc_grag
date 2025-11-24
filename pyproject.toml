@@ -1,0 +1,30 @@
+[project]
+name = "cc-quickstart"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface>=0.0.1",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+exclude = ["build", "dist", ".venv", "env"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "Q"]
+extend-ignore = [
+  "D",  # ignore docstring-specific rules if you don't enforce docstrings now
+  "E203", # common conflict with some formatters; fine to ignore
+]
+
+[dependency-groups]
+dev = [
+    "isort>=7.0.0",
+    "mypy>=1.18.2",
+    "nbstripout>=0.8.2",
+    "pre-commit>=4.4.0",
+    "ruff>=0.14.5",
+]

@@ -1,0 +1,7 @@
+features:
+  - id: add-customer-notes
+    title: Add Customer Notes to Orders
+    path: .claude/features/active/add-customer-notes
+    status: active
+    owner: development-team
+    summary: Enable support agents to add, view, and manage notes on customer orders for better service tracking and context.
